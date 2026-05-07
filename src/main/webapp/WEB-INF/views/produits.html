@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<h2>Exemple 6 : Hibernate 6 + H2</h2>
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Nom</th>
+        <th>Prix</th>
+    </tr>
+    <tr th:each="p : ${lesProduits}">
+        <td th:text="${p.id}"></td>
+        <td th:text="${p.nom}"></td>
+        <td th:text="${p.prix} + ' €'"></td>
+    </tr>
+</table>
+<br>
+<a href="/tp3_war_exploded/">Retour</a>
+</body>
+</html>

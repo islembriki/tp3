@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Portail Etudiants - Spring 6</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+        .card { border: 1px solid #ccc; padding: 20px; display: inline-block; border-radius: 10px; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <!-- #{...} est utilisé pour les messages multilingues -->
+    <h1 th:text="#{bienvenue.titre}">Bienvenue</h1>
+    <p th:text="#{bienvenue.message}">Message</p>
+
+    <!-- ${...} est utilisé pour les données du contrôleur -->
+    <p>Heure du serveur : <strong th:text="${heure}">00:00</strong></p>
+    <p>Config : <span th:text="${clef}">A2</span></p>
+
+    <hr>
+    <p th:text="#{langue.choisir}">Choisir la langue :</p>
+    <a href="?lang=fr">Français</a> |
+    <a href="?lang=en">English</a> |
+    <a href="?lang=ar">العربية</a>
+
+    <br><br>
+    <!-- Lien vers votre nouveau formulaire -->
+    <a href="formulaire" style="color: blue; font-weight: bold;">➡️ Aller au Formulaire (Exemple 2 & 5)</a>
+</div>
+</body>
+</html>

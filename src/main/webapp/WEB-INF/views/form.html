@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<h2>Formulaire Etudiant (Exemple 2 et 5)</h2>
+<form th:action="@{/bonjour}" th:object="${user}" method="post">
+    Nom: <input type="text" th:field="*{nom}" />
+    <span th:if="${#fields.hasErrors('nom')}" th:errors="*{nom}" style="color:red"></span><br/>
+
+    Prénom: <input type="text" th:field="*{prenom}" />
+    <span th:if="${#fields.hasErrors('prenom')}" th:errors="*{prenom}" style="color:red"></span><br/>
+
+    <button type="submit">Valider</button>
+</form>
+</body>
+</html>
